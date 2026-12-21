@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211b2c">
+  <meta name="description" content="Welcome to DELTAVERSE — a cute-but-creepy RPG world full of strange secrets and unexpected chaos.">
+  <title>DELTAVERSE — A little strange, a little lovely</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="DELTAVERSE home"><span class="mark">D</span> DELTA<span class="wordmark-light">VERSE</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#story">Story</a><a href="#characters">Characters</a><a href="#soundtrack">Soundtrack</a><a href="#updates">Updates</a>
+    </nav>
+    <a class="nav-cta" href="#game">Enter the game <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AN INDIE RPG PROJECT</p>
+        <h1>Welcome to<br><em>DELTAVERSE.</em></h1>
+        <p class="hero-sub">A little strange. A little lovely.<br>And maybe not quite what you expected.</p>
+        <div class="hero-actions"><a class="button primary" href="#story">Take a look <span>→</span></a><a class="text-link" href="#characters">Meet the inhabitants <span>↘</span></a></div>
+        <div class="hero-note"><span class="tiny-star">✳</span> PLEASE ENJOY YOUR STAY. PROBABLY.</div>
+      </div>
+      <div class="hero-art" aria-label="Lucy and Nova character artwork">
+        <div class="art-card lucy-card"><span class="art-label">01 / LUCY</span><img src="assets/lucy.png" alt="Lucy, a pixel-art girl with brown hair, blue eyes and a pink shirt"></div>
+        <div class="art-card nova-card"><span class="art-label">02 / NOVA</span><img src="assets/nova.png" alt="Nova, a cute purple cat-like pixel-art character"></div>
+        <div class="sticker sticker-one">HI!!</div><div class="sticker sticker-two">???</div>
+      </div>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="intro section" id="story">
+      <div class="section-kicker">01 — WHAT'S THIS PLACE?</div>
+      <div class="intro-grid"><h2>Some worlds are<br><span>hard to explain.</span></h2><div class="intro-text"><p>DELTAVERSE is an indie RPG project about characters, choices, and the strange things hiding just out of sight.</p><p>There's room for warm moments here. There's room for weird ones, too. You'll have to explore to find out which is which.</p><span class="scribble">(No pressure. Probably.)</span></div></div>
+      <button class="divider-line secret-trigger" id="secret-trigger" aria-expanded="false" aria-controls="secret-archive">
+        <span>✳</span><span>END OF TRANSMISSION? NOT YET.</span><span>✳</span>
+      </button>
+      <section class="secret-archive" id="secret-archive" hidden aria-label="Unknown files">
+        <div class="archive-heading">
+          <div><p class="eyebrow">UNLISTED DIRECTORY / 000</p><h3>Unknown <em>files.</em></h3></div>
+          <span class="archive-status">3 RECORDS FOUND</span>
+        </div>
+        <p class="archive-intro">These files were not included in the public directory. They may be incomplete. They may be old. One of them is dated tomorrow.</p>
+        <div class="file-list">
+          <details class="secret-file"><summary><span class="file-id">FILE_001</span><span class="file-name">visitor_log.txt</span><span class="file-mark">OPEN +</span></summary><div class="file-content"><p>VISITOR COUNT: 03</p><p>KNOWN VISITORS: 02</p><p>UNKNOWN VISITORS: 01</p><p class="file-warning">NOTE: The extra entry has no arrival time.</p></div></details>
+          <details class="secret-file"><summary><span class="file-id">FILE_002</span><span class="file-name">lucy_note.txt</span><span class="file-mark">OPEN +</span></summary><div class="file-content"><p>“If someone asks, tell them the hallway was always this long.”</p><p>— Lucy</p><p class="file-warning">The note is written on the back of a page from a book that does not exist.</p></div></details>
+          <details class="secret-file"><summary><span class="file-id">FILE_003</span><span class="file-name">nova_access.log</span><span class="file-mark">OPEN +</span></summary><div class="file-content"><p>NOVA ACCESS: GRANTED</p><p>NOVA ACCESS: DENIED</p><p>NOVA ACCESS: GRANTED</p><p class="file-warning">COMMENT: “I was already in here.”</p></div></details>
+        </div>
+        <p class="archive-footer">DIRECTORY STATUS: <span>VISIBLE</span><span class="archive-close-hint">Close this archive by clicking the divider again.</span></p>
+      </section>
+    </section>
+
+    <section class="characters section" id="characters">
+      <div class="section-kicker">02 — THE INHABITANTS</div>
+      <div class="section-heading"><h2>You'll meet<br><em>some people.</em></h2><p>They might be glad to see you.<br>They might have opinions.</p></div>
+      <div class="character-grid">
+        <article class="character-panel lucy-panel">
+          <div class="character-image"><img src="assets/lucy.png" alt="Lucy pixel-art character"></div>
+          <div class="character-info"><div class="character-top"><span>CHARACTER 001</span><span class="pill">FRIENDLY?</span></div><h3>Lucy<span>✳</span></h3><p>A little mysterious, but friendly. She seems to know more than she lets on — though she's not about to tell you everything at once.</p><button class="dialogue-button" data-character="lucy">Talk to Lucy <span>→</span></button><p class="character-dialogue" id="lucy-dialogue" aria-live="polite">“Oh, hi! I wasn't expecting anyone today...”</p></div>
+        </article>
+        <article class="character-panel nova-panel">
+          <div class="character-image"><img src="assets/nova.png" alt="Nova purple cat-like pixel-art character"></div>
+          <div class="character-info"><div class="character-top"><span>CHARACTER 002</span><span class="pill chaos">CHAOS LEVEL: ???</span></div><h3>Nova<span>★</span></h3><p>Funny, chaotic, and operating on a frequency known only to Nova. Conversations may become confusing. Snacks may disappear.</p><button class="dialogue-button" data-character="nova">Talk to Nova <span>→</span></button><p class="character-dialogue" id="nova-dialogue" aria-live="polite">“I have absolutely no idea what’s happening. Excellent.”</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="soundtrack section" id="soundtrack">
+      <div class="section-kicker">03 — SOUNDS FROM HERE</div>
+      <div class="soundtrack-box"><div><p class="eyebrow">AUDIO LOG / 001</p><h2>Every world<br>has a <em>sound.</em></h2><p class="sound-copy">The DELTAVERSE soundtrack is part of the journey. More tracks will appear here as they are ready.</p></div><div class="record-wrap"><div class="record"><div class="record-center">D<span>V</span></div></div><div class="record-caption">SIDE A — NOT FOUND (YET)</div></div></div>
+      <div class="soundtrack-foot"><span>♫ ORIGINAL MUSIC IN DEVELOPMENT</span><span>PLEASE CHECK BACK LATER ↗</span></div>
+    </section>
+
+    <section class="updates section" id="updates">
+      <div class="section-kicker">04 — RECENT DISCOVERIES</div>
+      <div class="updates-head"><h2>What's<br><em>happening?</em></h2><span class="update-stamp">DEV LOG<br>NO. 001</span></div>
+      <article class="update-card"><div class="update-date">LATEST ENTRY <span>—</span> DEVELOPMENT</div><div><h3>The world is taking shape.</h3><p>DELTAVERSE is in development. Characters, music, and the world itself are still being built. This page will grow alongside the game.</p></div><span class="update-arrow">↗</span></article>
+    </section>
+
+    <section class="game section" id="game"><div class="game-inner"><span class="game-eyebrow">THE NEXT STEP</span><h2>Ready to<br><em>enter?</em></h2><p>The game isn't ready to play just yet.<br>Good things take a little time.</p><span class="coming-soon">GAME IN DEVELOPMENT</span></div></section>
+
+    <section class="nova-message section" aria-label="A message from Nova"><div class="nova-bottom-art"><img src="assets/nova.png" alt="Nova"></div><div class="nova-speech"><span class="speech-label">A MESSAGE FROM NOVA</span><p id="nova-bottom-line">I may have pressed something. It was probably important.</p><button id="nova-more" class="nova-more">SAY SOMETHING ELSE <span>↻</span></button></div><span class="nova-spark">✦</span></section>
+  </main>
+  <footer class="footer"><a class="wordmark" href="#home"><span class="mark">D</span> DELTA<span class="wordmark-light">VERSE</span></a><span>MADE WITH CARE, CURIOSITY & A LITTLE CHAOS.</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> DELTAVERSE. ALL RIGHTS RESERVED.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
